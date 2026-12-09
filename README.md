@@ -1,1 +1,1 @@
-# yasushi.github.io
+素数真相解明
